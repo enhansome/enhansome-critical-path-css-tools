@@ -19,7 +19,7 @@
             "open_issues": 36,
             "owner": "addyosmani",
             "repo": "critical",
-            "stars": 10309,
+            "stars": 10310,
             "topics": [
               "critical-css",
               "critical-path-css",
@@ -74,7 +74,7 @@
             "open_issues": 0,
             "owner": "filamentgroup",
             "repo": "criticalCSS",
-            "stars": 1689,
+            "stars": 1688,
             "topics": []
           },
           "first_seen": "2026-08-28T07:06:24.097Z"
@@ -375,7 +375,7 @@
             "open_issues": 0,
             "owner": "filamentgroup",
             "repo": "loadCSS",
-            "stars": 6617,
+            "stars": 6616,
             "topics": []
           },
           "first_seen": "2026-08-28T07:06:24.097Z"
@@ -517,7 +517,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:31:42.347Z",
+    "last_updated": "2026-12-01T12:18:51.633Z",
     "original_repository_info": {
       "archived": false,
       "description": "Tools to prioritize above-the-fold (critical-path) CSS",
