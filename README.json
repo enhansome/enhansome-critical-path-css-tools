@@ -16,10 +16,10 @@
             "language": "JavaScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-24T22:23:41Z",
-            "open_issues": 36,
+            "open_issues": 38,
             "owner": "addyosmani",
             "repo": "critical",
-            "stars": 10310,
+            "stars": 10312,
             "topics": [
               "critical-css",
               "critical-path-css",
@@ -498,7 +498,7 @@
             "open_issues": 58,
             "owner": "uncss",
             "repo": "uncss",
-            "stars": 9382,
+            "stars": 9381,
             "topics": [
               "build-tool",
               "cleanup",
@@ -517,7 +517,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T12:18:51.633Z",
+    "last_updated": "2026-12-02T18:34:34.190Z",
     "original_repository_info": {
       "archived": false,
       "description": "Tools to prioritize above-the-fold (critical-path) CSS",
